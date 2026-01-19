@@ -1,0 +1,7 @@
+The sun is a star located at the center of the Solar System. 
+It is a nearly perfect sphere of hot plasma, heated to incandescence by nuclear fusion reactions in its core.
+The energy radiated by the Sun is necessary for life on Earth.
+The Sun's distance from Earth is approximately 149.6 million kilometers.
+Ollama is a tool for running large language models locally.
+It allows you to run models like Llama 2 and Mistral on your own machine.
+Antigravity is an AI coding assistant.
